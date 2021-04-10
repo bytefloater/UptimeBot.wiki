@@ -1,0 +1,1 @@
+<img src="https://raw.githubusercontent.com/bytefloater/UptimeBot/master/webserver/static/images/uptimerobot-logo.png" width="128" height="128" />
